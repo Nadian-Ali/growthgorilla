@@ -1,0 +1,14 @@
+{
+  "users": [
+    {
+      "id": "u_001",
+      "email": "demo@growthgorilla.local",
+      "full_name": "Demo User",
+      "role": "admin"
+    }
+  ],
+  "session": {
+    "is_authenticated": false,
+    "token": null
+  }
+}

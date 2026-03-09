@@ -1,0 +1,18 @@
+{
+  "subscriptions": [
+    {
+      "id": "sub_001",
+      "plan_name": "Starter",
+      "status": "active",
+      "price_monthly": 49
+    }
+  ],
+  "invoices": [
+    {
+      "id": "inv_001",
+      "amount": 49,
+      "currency": "USD",
+      "status": "paid"
+    }
+  ]
+}

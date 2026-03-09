@@ -1,0 +1,26 @@
+{
+  "prompts": [
+    {
+      "id": "pr_001",
+      "title": "Welcome Prompt",
+      "model": "gpt-4.1-mini",
+      "temperature": 0.2
+    }
+  ],
+  "completions": [
+    {
+      "id": "cmpl_001",
+      "prompt_id": "pr_001",
+      "status": "completed",
+      "output_preview": "Hello and welcome to GrowthGorilla."
+    }
+  ],
+  "embeddings": [
+    {
+      "id": "emb_001",
+      "provider": "openai",
+      "dimensions": 1536,
+      "status": "ready"
+    }
+  ]
+}
